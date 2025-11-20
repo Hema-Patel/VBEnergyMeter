@@ -1,0 +1,2633 @@
+{
+  "custom": {},
+  "params": {},
+  "props": {
+    "defaultSize": {
+      "height": 1080,
+      "width": 1920
+    },
+    "style": {
+      "backgroundColor": "#f8fafc",
+      "backgroundImage": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "minHeight": "100vh"
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "PowerIcon"
+                            },
+                            "position": {
+                              "basis": "60px"
+                            },
+                            "props": {
+                              "color": "#ffffff",
+                              "path": "material/flash_on",
+                              "style": {
+                                "filter": "drop-shadow(0 4px 8px rgba(0,0,0,0.2))",
+                                "fontSize": "48px"
+                              }
+                            },
+                            "type": "ia.display.icon"
+                          },
+                          {
+                            "meta": {
+                              "name": "Title"
+                            },
+                            "position": {
+                              "basis": "600px"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#ffffff",
+                                "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+                                "fontSize": 36,
+                                "fontWeight": "800",
+                                "margin": "0 20px",
+                                "textShadow": "2px 2px 4px rgba(0,0,0,0.3)"
+                              },
+                              "text": "⚡ Schneider Energy Meter Pro"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "Subtitle"
+                            },
+                            "position": {
+                              "basis": "300px"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#e2e8f0",
+                                "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+                                "fontSize": 18,
+                                "fontWeight": "500",
+                                "margin": "5px 20px 0 20px",
+                                "textShadow": "1px 1px 2px rgba(0,0,0,0.2)"
+                              },
+                              "text": "🔋 Real-time Energy Monitoring \u0026 Analytics"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "TitleSection"
+                        },
+                        "position": {
+                          "basis": "1121px"
+                        },
+                        "props": {
+                          "alignItems": "center"
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "CurrentTime"
+                            },
+                            "position": {
+                              "basis": "150px"
+                            },
+                            "propConfig": {
+                              "props.text": {
+                                "binding": {
+                                  "config": {
+                                    "expression": "now(1)"
+                                  },
+                                  "transforms": [
+                                    {
+                                      "format": "HH:mm:ss",
+                                      "formatType": "datetime",
+                                      "type": "format"
+                                    }
+                                  ],
+                                  "type": "expr"
+                                }
+                              }
+                            },
+                            "props": {
+                              "style": {
+                                "backdropFilter": "blur(10px)",
+                                "backgroundColor": "rgba(255,255,255,0.1)",
+                                "border": "1px solid rgba(255,255,255,0.2)",
+                                "borderRadius": "12px",
+                                "color": "#ffffff",
+                                "fontFamily": "JetBrains Mono, monospace",
+                                "fontSize": 20,
+                                "fontWeight": "700",
+                                "padding": "8px 16px",
+                                "textShadow": "1px 1px 2px rgba(0,0,0,0.3)"
+                              }
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "StatusDot"
+                                },
+                                "position": {
+                                  "basis": "15px"
+                                },
+                                "props": {
+                                  "color": "#22c55e",
+                                  "path": "material/fiber_manual_record"
+                                },
+                                "type": "ia.display.icon"
+                              },
+                              {
+                                "meta": {
+                                  "name": "StatusText"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#ffffff",
+                                    "fontSize": 14,
+                                    "fontWeight": "bold",
+                                    "marginLeft": 8,
+                                    "textShadow": "1px 1px 2px rgba(0,0,0,0.3)"
+                                  },
+                                  "text": "🟢 ONLINE"
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "OnlineStatus"
+                            },
+                            "position": {
+                              "basis": "112px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "center",
+                              "style": {
+                                "backdropFilter": "blur(10px)",
+                                "backgroundColor": "rgba(34, 197, 94, 0.2)",
+                                "borderColor": "rgba(255,255,255,0.3)",
+                                "borderRadius": 16,
+                                "borderStyle": "solid",
+                                "borderWidth": 1,
+                                "boxShadow": "0 4px 15px rgba(0,0,0,0.1)",
+                                "margin": 8,
+                                "padding": "12px 16px"
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          }
+                        ],
+                        "meta": {
+                          "name": "StatusSection"
+                        },
+                        "position": {
+                          "basis": "225px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "justify": "flex-end"
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "HeaderContent"
+                    },
+                    "position": {
+                      "basis": "90px"
+                    },
+                    "type": "ia.container.flex"
+                  }
+                ],
+                "meta": {
+                  "name": "Header"
+                },
+                "position": {
+                  "basis": "98px"
+                },
+                "props": {
+                  "direction": "column",
+                  "style": {
+                    "backdropFilter": "blur(20px)",
+                    "background": "linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%)",
+                    "borderColor": "rgba(255,255,255,0.2)",
+                    "borderRadius": 24,
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "boxShadow": "0 8px 32px rgba(0,0,0,0.1)",
+                    "margin": "20px",
+                    "padding": "24px 32px"
+                  }
+                },
+                "type": "ia.container.flex"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Icon"
+                            },
+                            "position": {
+                              "basis": "40px"
+                            },
+                            "props": {
+                              "color": "#10b981",
+                              "path": "material/flash_on",
+                              "style": {
+                                "filter": "drop-shadow(0 2px 4px rgba(16, 185, 129, 0.3))",
+                                "fontSize": "28px"
+                              }
+                            },
+                            "type": "ia.display.icon"
+                          },
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#64748b",
+                                "fontSize": 13,
+                                "fontWeight": "700",
+                                "letterSpacing": "0.5px",
+                                "textTransform": "uppercase"
+                              },
+                              "text": "⚡ ACTIVE POWER"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "CardHeader"
+                        },
+                        "position": {
+                          "basis": "40px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "justify": "space-between"
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Value"
+                            },
+                            "position": {
+                              "basis": "120px"
+                            },
+                            "propConfig": {
+                              "props.text": {
+                                "binding": {
+                                  "config": {
+                                    "tagPath": "[default]Energy Meter/Power/Active_Power_Total"
+                                  },
+                                  "transforms": [
+                                    {
+                                      "format": "#,##0.00",
+                                      "formatType": "numeric",
+                                      "type": "format"
+                                    }
+                                  ],
+                                  "type": "tag"
+                                }
+                              }
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 32,
+                                "fontWeight": "bold"
+                              }
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "Unit"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#64748b",
+                                "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, sans-serif",
+                                "fontSize": 20,
+                                "fontWeight": "600",
+                                "marginLeft": 12
+                              },
+                              "text": "kW"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "ValueDisplay"
+                        },
+                        "props": {
+                          "alignItems": "baseline"
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "ActivePowerCard"
+                    },
+                    "position": {
+                      "basis": "319px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "style": {
+                        "backdropFilter": "blur(20px)",
+                        "background": "linear-gradient(135deg, rgba(16, 185, 129, 0.25) 0%, rgba(5, 150, 105, 0.15) 100%)",
+                        "clipPath": "polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%)",
+                        "borderColor": "rgba(16, 185, 129, 0.4)",
+                        "borderRadius": "0px",
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "boxShadow": "0 12px 40px rgba(16, 185, 129, 0.3), inset 0 2px 0 rgba(255,255,255,0.3)",
+                        "margin": "20px",
+                        "padding": "30px 25px",
+                        "transition": "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
+                        "position": "relative"
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Icon"
+                            },
+                            "position": {
+                              "basis": "40px"
+                            },
+                            "props": {
+                              "color": "#f59e0b",
+                              "path": "material/trending_up"
+                            },
+                            "type": "ia.display.icon"
+                          },
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#6b7280",
+                                "fontSize": 11,
+                                "fontWeight": "600"
+                              },
+                              "text": "REACTIVE POWER"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "CardHeader"
+                        },
+                        "position": {
+                          "basis": "40px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "justify": "space-between"
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Value"
+                            },
+                            "position": {
+                              "basis": "120px"
+                            },
+                            "propConfig": {
+                              "props.text": {
+                                "binding": {
+                                  "config": {
+                                    "tagPath": "[default]Energy Meter/Power/Reactive_Power_Total"
+                                  },
+                                  "transforms": [
+                                    {
+                                      "format": "#,##0.00",
+                                      "formatType": "numeric",
+                                      "type": "format"
+                                    }
+                                  ],
+                                  "type": "tag"
+                                }
+                              }
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 32,
+                                "fontWeight": "bold"
+                              }
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "Unit"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#6b7280",
+                                "fontSize": 16,
+                                "marginLeft": 8
+                              },
+                              "text": "kVAr"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "ValueDisplay"
+                        },
+                        "props": {
+                          "alignItems": "baseline"
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "ReactivePowerCard"
+                    },
+                    "position": {
+                      "basis": "354px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "style": {
+                        "backgroundColor": "transparent",
+                        "background": "linear-gradient(135deg, rgba(245, 158, 11, 0.25) 0%, rgba(217, 119, 6, 0.15) 100%)",
+                        "clipPath": "polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)",
+                        "borderColor": "rgba(245, 158, 11, 0.4)",
+                        "borderRadius": "0px",
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "boxShadow": "0 12px 40px rgba(245, 158, 11, 0.3), inset 0 2px 0 rgba(255,255,255,0.3)",
+                        "margin": "20px",
+                        "padding": "40px 25px",
+                        "transition": "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)"
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Icon"
+                            },
+                            "position": {
+                              "basis": "40px"
+                            },
+                            "props": {
+                              "color": "#3b82f6",
+                              "path": "material/battery_charging_full"
+                            },
+                            "type": "ia.display.icon"
+                          },
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#6b7280",
+                                "fontSize": 11,
+                                "fontWeight": "600"
+                              },
+                              "text": "APPARENT POWER"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "CardHeader"
+                        },
+                        "position": {
+                          "basis": "40px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "justify": "space-between"
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Value"
+                            },
+                            "position": {
+                              "basis": "120px"
+                            },
+                            "propConfig": {
+                              "props.text": {
+                                "binding": {
+                                  "config": {
+                                    "tagPath": "[default]Energy Meter/Power/Apparent_Power_Total"
+                                  },
+                                  "transforms": [
+                                    {
+                                      "format": "#,##0.00",
+                                      "formatType": "numeric",
+                                      "type": "format"
+                                    }
+                                  ],
+                                  "type": "tag"
+                                }
+                              }
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 32,
+                                "fontWeight": "bold"
+                              }
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "Unit"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#6b7280",
+                                "fontSize": 16,
+                                "marginLeft": 8
+                              },
+                              "text": "kVA"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "ValueDisplay"
+                        },
+                        "props": {
+                          "alignItems": "baseline"
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "ApparentPowerCard"
+                    },
+                    "position": {
+                      "basis": "334px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "style": {
+                        "backgroundColor": "transparent",
+                        "background": "linear-gradient(135deg, rgba(59, 130, 246, 0.25) 0%, rgba(37, 99, 235, 0.15) 100%)",
+                        "borderRadius": "50%",
+                        "borderColor": "rgba(59, 130, 246, 0.4)",
+                        "borderStyle": "solid",
+                        "borderWidth": 3,
+                        "boxShadow": "0 15px 50px rgba(59, 130, 246, 0.4), inset 0 3px 0 rgba(255,255,255,0.4)",
+                        "margin": "20px",
+                        "padding": "35px 20px",
+                        "transition": "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
+                        "display": "flex",
+                        "alignItems": "center",
+                        "justifyContent": "center"
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Icon"
+                            },
+                            "position": {
+                              "basis": "40px"
+                            },
+                            "props": {
+                              "color": "#8b5cf6",
+                              "path": "material/speed"
+                            },
+                            "type": "ia.display.icon"
+                          },
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#6b7280",
+                                "fontSize": 11,
+                                "fontWeight": "600"
+                              },
+                              "text": "POWER FACTOR"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "CardHeader"
+                        },
+                        "position": {
+                          "basis": "40px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "justify": "space-between"
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Value"
+                            },
+                            "position": {
+                              "basis": "120px"
+                            },
+                            "propConfig": {
+                              "props.text": {
+                                "binding": {
+                                  "config": {
+                                    "tagPath": "[default]Energy Meter/Power Factor/Avg_PF"
+                                  },
+                                  "transforms": [
+                                    {
+                                      "format": "0.000",
+                                      "formatType": "numeric",
+                                      "type": "format"
+                                    }
+                                  ],
+                                  "type": "tag"
+                                }
+                              }
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 32,
+                                "fontWeight": "bold"
+                              }
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "ValueDisplay"
+                        },
+                        "props": {
+                          "alignItems": "baseline"
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "PowerFactorCard"
+                    },
+                    "position": {
+                      "basis": "341px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "style": {
+                        "backgroundColor": "transparent",
+                        "background": "linear-gradient(135deg, rgba(139, 92, 246, 0.25) 0%, rgba(109, 40, 217, 0.15) 100%)",
+                        "clipPath": "polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%)",
+                        "borderColor": "rgba(139, 92, 246, 0.4)",
+                        "borderRadius": "0px",
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "boxShadow": "0 15px 50px rgba(139, 92, 246, 0.4), inset 0 3px 0 rgba(255,255,255,0.4)",
+                        "margin": "20px",
+                        "padding": "35px 30px",
+                        "transition": "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)"
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  }
+                ],
+                "meta": {
+                  "name": "MainMetrics"
+                },
+                "position": {
+                  "basis": "180px"
+                },
+                "props": {
+                  "style": {
+                    "margin": "15px",
+                    "background": "linear-gradient(45deg, rgba(99, 102, 241, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%)",
+                    "borderRadius": "30px",
+                    "padding": "20px",
+                    "backdropFilter": "blur(10px)",
+                    "border": "2px solid rgba(255,255,255,0.2)",
+                    "boxShadow": "0 15px 35px rgba(99, 102, 241, 0.2)"
+                  }
+                },
+                "type": "ia.container.flex"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 16,
+                                "fontWeight": "bold"
+                              },
+                              "text": "Phase L1"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "StatusDot"
+                            },
+                            "position": {
+                              "basis": "15px"
+                            },
+                            "props": {
+                              "color": "#ef4444",
+                              "path": "material/fiber_manual_record"
+                            },
+                            "type": "ia.display.icon"
+                          }
+                        ],
+                        "meta": {
+                          "name": "PhaseHeader"
+                        },
+                        "position": {
+                          "basis": "35px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "justify": "space-between"
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "Label"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#6b7280",
+                                    "fontSize": 12
+                                  },
+                                  "text": "Voltage:"
+                                },
+                                "type": "ia.display.label"
+                              },
+                              {
+                                "meta": {
+                                  "name": "Value"
+                                },
+                                "propConfig": {
+                                  "props.text": {
+                                    "binding": {
+                                      "config": {
+                                        "expression": "toString({[default]Energy Meter/Voltage/Voltage_L1}, \"#,##0.00\") + \" V\""
+                                      },
+                                      "type": "expr"
+                                    }
+                                  }
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#1f2937",
+                                    "fontSize": 13,
+                                    "fontWeight": "bold"
+                                  }
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "VoltageRow"
+                            },
+                            "position": {
+                              "basis": "43px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "space-between",
+                              "style": {
+                                "backgroundColor": "#ffffff",
+                                "borderRadius": 8,
+                                "margin": 3,
+                                "padding": 10
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          },
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "Label"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#6b7280",
+                                    "fontSize": 12
+                                  },
+                                  "text": "Current:"
+                                },
+                                "type": "ia.display.label"
+                              },
+                              {
+                                "meta": {
+                                  "name": "Value"
+                                },
+                                "propConfig": {
+                                  "props.text": {
+                                    "binding": {
+                                      "config": {
+                                        "expression": "toString({[default]Energy Meter/Current/Current_L1}, \"#,##0.00\") + \" A\""
+                                      },
+                                      "type": "expr"
+                                    }
+                                  }
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#1f2937",
+                                    "fontSize": 13,
+                                    "fontWeight": "bold"
+                                  }
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "CurrentRow"
+                            },
+                            "position": {
+                              "basis": "41px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "space-between",
+                              "style": {
+                                "backgroundColor": "#ffffff",
+                                "borderRadius": 8,
+                                "margin": 3,
+                                "padding": 10
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          },
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "Label"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#6b7280",
+                                    "fontSize": 12
+                                  },
+                                  "text": "Power Factor:"
+                                },
+                                "type": "ia.display.label"
+                              },
+                              {
+                                "meta": {
+                                  "name": "Value"
+                                },
+                                "propConfig": {
+                                  "props.text": {
+                                    "binding": {
+                                      "config": {
+                                        "expression": "toString({[default]Energy Meter/Power Factor/PF_L1}, \"0.000\")"
+                                      },
+                                      "type": "expr"
+                                    }
+                                  }
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#1f2937",
+                                    "fontSize": 13,
+                                    "fontWeight": "bold"
+                                  }
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "PFRow"
+                            },
+                            "position": {
+                              "basis": "40px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "space-between",
+                              "style": {
+                                "backgroundColor": "#ffffff",
+                                "borderRadius": 8,
+                                "margin": 3,
+                                "padding": 10
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          }
+                        ],
+                        "meta": {
+                          "name": "Metrics"
+                        },
+                        "props": {
+                          "direction": "column"
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "PhaseL1"
+                    },
+                    "position": {
+                      "basis": "295px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "style": {
+                        "background": "linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(220, 38, 38, 0.05) 100%)",
+                        "backdropFilter": "blur(15px)",
+                        "borderColor": "rgba(239, 68, 68, 0.3)",
+                        "borderRadius": "40px 80px 40px 80px",
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "margin": "15px",
+                        "padding": "25px",
+                        "boxShadow": "0 20px 60px rgba(239, 68, 68, 0.2), inset 0 3px 0 rgba(255,255,255,0.3)",
+                        "transition": "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
+                        "position": "relative"
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 16,
+                                "fontWeight": "bold"
+                              },
+                              "text": "Phase L2"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "StatusDot"
+                            },
+                            "position": {
+                              "basis": "15px"
+                            },
+                            "props": {
+                              "color": "#eab308",
+                              "path": "material/fiber_manual_record"
+                            },
+                            "type": "ia.display.icon"
+                          }
+                        ],
+                        "meta": {
+                          "name": "PhaseHeader"
+                        },
+                        "position": {
+                          "basis": "35px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "justify": "space-between"
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "Label"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#6b7280",
+                                    "fontSize": 12
+                                  },
+                                  "text": "Voltage:"
+                                },
+                                "type": "ia.display.label"
+                              },
+                              {
+                                "meta": {
+                                  "name": "Value"
+                                },
+                                "propConfig": {
+                                  "props.text": {
+                                    "binding": {
+                                      "config": {
+                                        "expression": "toString({[default]Energy Meter/Voltage/Voltage_L2}, \"#,##0.00\") + \" V\""
+                                      },
+                                      "type": "expr"
+                                    }
+                                  }
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#1f2937",
+                                    "fontSize": 13,
+                                    "fontWeight": "bold"
+                                  }
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "VoltageRow"
+                            },
+                            "position": {
+                              "basis": "41px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "space-between",
+                              "style": {
+                                "backgroundColor": "#ffffff",
+                                "borderRadius": 8,
+                                "margin": 3,
+                                "padding": 10
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          },
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "Label"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#6b7280",
+                                    "fontSize": 12
+                                  },
+                                  "text": "Current:"
+                                },
+                                "type": "ia.display.label"
+                              },
+                              {
+                                "meta": {
+                                  "name": "Value"
+                                },
+                                "propConfig": {
+                                  "props.text": {
+                                    "binding": {
+                                      "config": {
+                                        "expression": "toString({[default]Energy Meter/Current/Current_L2}, \"#,##0.00\") + \" A\""
+                                      },
+                                      "type": "expr"
+                                    }
+                                  }
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#1f2937",
+                                    "fontSize": 13,
+                                    "fontWeight": "bold"
+                                  }
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "CurrentRow"
+                            },
+                            "position": {
+                              "basis": "41px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "space-between",
+                              "style": {
+                                "backgroundColor": "#ffffff",
+                                "borderRadius": 8,
+                                "margin": 3,
+                                "padding": 10
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          },
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "Label"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#6b7280",
+                                    "fontSize": 12
+                                  },
+                                  "text": "Power Factor:"
+                                },
+                                "type": "ia.display.label"
+                              },
+                              {
+                                "meta": {
+                                  "name": "Value"
+                                },
+                                "propConfig": {
+                                  "props.text": {
+                                    "binding": {
+                                      "config": {
+                                        "expression": "toString({[default]Energy Meter/Power Factor/PF_L2}, \"0.000\")"
+                                      },
+                                      "type": "expr"
+                                    }
+                                  }
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#1f2937",
+                                    "fontSize": 13,
+                                    "fontWeight": "bold"
+                                  }
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "PFRow"
+                            },
+                            "position": {
+                              "basis": "42px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "space-between",
+                              "style": {
+                                "backgroundColor": "#ffffff",
+                                "borderRadius": 8,
+                                "margin": 3,
+                                "padding": 10
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          }
+                        ],
+                        "meta": {
+                          "name": "Metrics"
+                        },
+                        "props": {
+                          "direction": "column"
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "PhaseL2"
+                    },
+                    "position": {
+                      "basis": "295px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "style": {
+                        "background": "linear-gradient(135deg, rgba(34, 197, 94, 0.15) 0%, rgba(21, 128, 61, 0.05) 100%)",
+                        "backdropFilter": "blur(15px)",
+                        "borderColor": "rgba(34, 197, 94, 0.3)",
+                        "borderRadius": "50%",
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "margin": "15px",
+                        "padding": "30px 20px",
+                        "boxShadow": "0 20px 60px rgba(34, 197, 94, 0.2), inset 0 3px 0 rgba(255,255,255,0.3)",
+                        "transition": "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
+                        "transform": "scale(1.05)"
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 16,
+                                "fontWeight": "bold"
+                              },
+                              "text": "Phase L3"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "StatusDot"
+                            },
+                            "position": {
+                              "basis": "15px"
+                            },
+                            "props": {
+                              "color": "#3b82f6",
+                              "path": "material/fiber_manual_record"
+                            },
+                            "type": "ia.display.icon"
+                          }
+                        ],
+                        "meta": {
+                          "name": "PhaseHeader"
+                        },
+                        "position": {
+                          "basis": "35px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "justify": "space-between"
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "Label"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#6b7280",
+                                    "fontSize": 12
+                                  },
+                                  "text": "Voltage:"
+                                },
+                                "type": "ia.display.label"
+                              },
+                              {
+                                "meta": {
+                                  "name": "Value"
+                                },
+                                "propConfig": {
+                                  "props.text": {
+                                    "binding": {
+                                      "config": {
+                                        "expression": "toString({[default]Energy Meter/Voltage/Voltage_L3}, \"#,##0.00\") + \" V\""
+                                      },
+                                      "type": "expr"
+                                    }
+                                  }
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#1f2937",
+                                    "fontSize": 13,
+                                    "fontWeight": "bold"
+                                  }
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "VoltageRow"
+                            },
+                            "position": {
+                              "basis": "51px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "space-between",
+                              "style": {
+                                "backgroundColor": "#ffffff",
+                                "borderRadius": 8,
+                                "margin": 3,
+                                "padding": 10
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          },
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "Label"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#6b7280",
+                                    "fontSize": 12
+                                  },
+                                  "text": "Current:"
+                                },
+                                "type": "ia.display.label"
+                              },
+                              {
+                                "meta": {
+                                  "name": "Value"
+                                },
+                                "propConfig": {
+                                  "props.text": {
+                                    "binding": {
+                                      "config": {
+                                        "expression": "toString({[default]Energy Meter/Current/Current_L3}, \"#,##0.00\") + \" A\""
+                                      },
+                                      "type": "expr"
+                                    }
+                                  }
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#1f2937",
+                                    "fontSize": 13,
+                                    "fontWeight": "bold"
+                                  }
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "CurrentRow"
+                            },
+                            "position": {
+                              "basis": "41px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "space-between",
+                              "style": {
+                                "backgroundColor": "#ffffff",
+                                "borderRadius": 8,
+                                "margin": 3,
+                                "padding": 10
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          },
+                          {
+                            "children": [
+                              {
+                                "meta": {
+                                  "name": "Label"
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#6b7280",
+                                    "fontSize": 12
+                                  },
+                                  "text": "Power Factor:"
+                                },
+                                "type": "ia.display.label"
+                              },
+                              {
+                                "meta": {
+                                  "name": "Value"
+                                },
+                                "propConfig": {
+                                  "props.text": {
+                                    "binding": {
+                                      "config": {
+                                        "expression": "toString({[default]Energy Meter/Power Factor/PF_L3}, \"0.000\")"
+                                      },
+                                      "type": "expr"
+                                    }
+                                  }
+                                },
+                                "props": {
+                                  "style": {
+                                    "color": "#1f2937",
+                                    "fontSize": 13,
+                                    "fontWeight": "bold"
+                                  }
+                                },
+                                "type": "ia.display.label"
+                              }
+                            ],
+                            "meta": {
+                              "name": "PFRow"
+                            },
+                            "position": {
+                              "basis": "45px"
+                            },
+                            "props": {
+                              "alignItems": "center",
+                              "justify": "space-between",
+                              "style": {
+                                "backgroundColor": "#ffffff",
+                                "borderRadius": 8,
+                                "margin": 3,
+                                "padding": 10
+                              }
+                            },
+                            "type": "ia.container.flex"
+                          }
+                        ],
+                        "meta": {
+                          "name": "Metrics"
+                        },
+                        "props": {
+                          "direction": "column"
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "PhaseL3"
+                    },
+                    "position": {
+                      "basis": "295px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "style": {
+                        "background": "linear-gradient(135deg, rgba(168, 85, 247, 0.15) 0%, rgba(126, 34, 206, 0.05) 100%)",
+                        "backdropFilter": "blur(15px)",
+                        "borderColor": "rgba(168, 85, 247, 0.3)",
+                        "borderRadius": "70px 30px 60px 40px",
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "margin": "15px",
+                        "padding": "25px",
+                        "boxShadow": "0 20px 60px rgba(168, 85, 247, 0.2), inset 0 3px 0 rgba(255,255,255,0.3)",
+                        "transition": "all 0.4s cubic-bezier(0.4, 0, 0.2, 1)",
+                        "position": "relative"
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "position": {
+                              "basis": "50px"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#000000",
+                                "fontFamily": "inherit",
+                                "fontSize": 14,
+                                "margin": 5
+                              },
+                              "text": "Avg_Voltage"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "SimpleGauge"
+                            },
+                            "position": {
+                              "basis": "175px"
+                            },
+                            "props": {
+                              "animate": true,
+                              "arc": {
+                                "color": "#83C9AA",
+                                "cornerRadius": 20,
+                                "width": 15
+                              },
+                              "arcBackground": {
+                                "color": "#808080"
+                              },
+                              "label": {
+                                "color": "#2B2B2B"
+                              },
+                              "maxValue": 400,
+                              "value": 220
+                            },
+                            "type": "ia.chart.simple-gauge"
+                          }
+                        ],
+                        "meta": {
+                          "name": "FlexContainer"
+                        },
+                        "position": {
+                          "basis": "208px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "direction": "column",
+                          "style": {
+                            "overflow": "hidden"
+                          }
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "position": {
+                              "basis": "50px"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#000000",
+                                "fontFamily": "inherit",
+                                "fontSize": 14,
+                                "margin": 5
+                              },
+                              "text": "Avg_Current"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "SimpleGauge"
+                            },
+                            "position": {
+                              "basis": "175px"
+                            },
+                            "props": {
+                              "animate": true,
+                              "arc": {
+                                "color": "#EA94D9",
+                                "cornerRadius": 20,
+                                "width": 15
+                              },
+                              "arcBackground": {
+                                "color": "#808080"
+                              },
+                              "label": {
+                                "color": "#2B2B2B"
+                              },
+                              "maxValue": 400,
+                              "value": 220
+                            },
+                            "type": "ia.chart.simple-gauge"
+                          }
+                        ],
+                        "meta": {
+                          "name": "FlexContainer_0"
+                        },
+                        "position": {
+                          "basis": "208px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "direction": "column",
+                          "style": {
+                            "overflow": "hidden"
+                          }
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "position": {
+                              "basis": "50px"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#000000",
+                                "fontFamily": "inherit",
+                                "fontSize": 14,
+                                "margin": 5
+                              },
+                              "text": "Avg_Power Factor"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "SimpleGauge"
+                            },
+                            "position": {
+                              "basis": "175px"
+                            },
+                            "props": {
+                              "animate": true,
+                              "arc": {
+                                "color": "#E59980",
+                                "cornerRadius": 20,
+                                "width": 15
+                              },
+                              "arcBackground": {
+                                "color": "#808080"
+                              },
+                              "label": {
+                                "color": "#2B2B2B"
+                              },
+                              "maxValue": 400,
+                              "value": 220
+                            },
+                            "type": "ia.chart.simple-gauge"
+                          }
+                        ],
+                        "meta": {
+                          "name": "FlexContainer_1"
+                        },
+                        "position": {
+                          "basis": "208px"
+                        },
+                        "props": {
+                          "alignItems": "center",
+                          "direction": "column",
+                          "style": {
+                            "overflow": "hidden"
+                          }
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "FlexContainer"
+                    },
+                    "position": {
+                      "basis": "959px"
+                    },
+                    "props": {
+                      "style": {
+                        "backgroundColor": "#FFFFFF40",
+                        "borderBottomLeftRadius": 20,
+                        "borderBottomRightRadius": 20,
+                        "borderColor": "#D5D5D5",
+                        "borderStyle": "solid",
+                        "borderTopLeftRadius": 20,
+                        "borderTopRightRadius": 20,
+                        "borderWidth": 0.2
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  }
+                ],
+                "meta": {
+                  "name": "PhaseDetails"
+                },
+                "position": {
+                  "basis": "244px"
+                },
+                "props": {
+                  "style": {
+                    "margin": 10
+                  }
+                },
+                "type": "ia.container.flex"
+              },
+              {
+                "children": [
+                  {
+                    "meta": {
+                      "name": "PieChart"
+                    },
+                    "position": {
+                      "basis": "897px"
+                    },
+                    "props": {
+                      "colors": [
+                        "#D00080",
+                        "#C5F2D9",
+                        "#FFBCBF",
+                        "#00A9C6",
+                        "#E69300"
+                      ],
+                      "cutoutRadius": 60,
+                      "data": [
+                        {
+                          "count": 36,
+                          "flavor": "Active Power"
+                        },
+                        {
+                          "count": 17,
+                          "flavor": "Reactive Power"
+                        },
+                        {
+                          "count": 14,
+                          "flavor": "Apparent Power"
+                        }
+                      ],
+                      "labels": {
+                        "color": "#555555"
+                      },
+                      "selection": {
+                        "enabled": true
+                      },
+                      "threeDimensional": true,
+                      "title": "Power Distribution",
+                      "titleColor": "#000000"
+                    },
+                    "type": "ia.chart.pie"
+                  },
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "Label"
+                        },
+                        "position": {
+                          "basis": "70px"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#000000",
+                            "fontFamily": "inherit",
+                            "fontSize": 17
+                          },
+                          "text": "Frequency"
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "Gauge"
+                        },
+                        "position": {
+                          "basis": "213px"
+                        },
+                        "props": {
+                          "backgroundColor": "",
+                          "innerAxis": {
+                            "data": "secondaryValue",
+                            "maxValue": 80,
+                            "percentRadius": 85,
+                            "show": false,
+                            "width": 1
+                          },
+                          "outerAxis": {
+                            "data": "value",
+                            "maxValue": 60,
+                            "percentRadius": 100,
+                            "ranges": [
+                              {
+                                "color": "#47FF47",
+                                "end": 20,
+                                "start": 0,
+                                "width": 14
+                              },
+                              {
+                                "color": "#FFAC15F7",
+                                "end": 45,
+                                "start": 20,
+                                "width": 14
+                              },
+                              {
+                                "color": "#FF0000",
+                                "end": 60,
+                                "start": 45,
+                                "width": 14
+                              }
+                            ],
+                            "show": true,
+                            "width": 1
+                          },
+                          "value": 50
+                        },
+                        "type": "ia.chart.gauge"
+                      }
+                    ],
+                    "meta": {
+                      "name": "FlexContainer"
+                    },
+                    "position": {
+                      "basis": "591px"
+                    },
+                    "props": {
+                      "alignItems": "center",
+                      "direction": "column",
+                      "style": {
+                        "backgroundColor": "#FFFFFF4A",
+                        "borderBottomLeftRadius": 20,
+                        "borderBottomRightRadius": 20,
+                        "borderColor": "#D5D5D5",
+                        "borderStyle": "solid",
+                        "borderTopLeftRadius": 20,
+                        "borderTopRightRadius": 20,
+                        "borderWidth": 0.2
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  }
+                ],
+                "meta": {
+                  "name": "GaugesRow"
+                },
+                "position": {
+                  "basis": "305px"
+                },
+                "props": {
+                  "style": {
+                    "margin": 10,
+                    "overflow": "hidden"
+                  }
+                },
+                "type": "ia.container.flex"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "Label"
+                        },
+                        "position": {
+                          "basis": "30px"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#15803d",
+                            "fontSize": 13,
+                            "fontWeight": "600"
+                          },
+                          "text": "Import Energy"
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "Value"
+                        },
+                        "propConfig": {
+                          "props.text": {
+                            "binding": {
+                              "config": {
+                                "tagPath": "[default]Energy Meter/Energy/Import_kWh"
+                              },
+                              "transforms": [
+                                {
+                                  "format": "#,##0.##",
+                                  "formatType": "numeric",
+                                  "type": "format"
+                                }
+                              ],
+                              "type": "tag"
+                            }
+                          }
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#15803d",
+                            "fontSize": 28,
+                            "fontWeight": "bold"
+                          }
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "Unit"
+                        },
+                        "position": {
+                          "basis": "25px"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#166534",
+                            "fontSize": 12,
+                            "fontWeight": "500"
+                          },
+                          "text": "kWh"
+                        },
+                        "type": "ia.display.label"
+                      }
+                    ],
+                    "meta": {
+                      "name": "ImportEnergy"
+                    },
+                    "position": {
+                      "basis": "186px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "justify": "center",
+                      "style": {
+                        "background": "linear-gradient(to bottom right, #dcfce7, #bbf7d0)",
+                        "borderColor": "#86efac",
+                        "borderRadius": 16,
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "margin": 5,
+                        "padding": 20
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "Label"
+                        },
+                        "position": {
+                          "basis": "30px"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#b91c1c",
+                            "fontSize": 13,
+                            "fontWeight": "600"
+                          },
+                          "text": "Export Energy"
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "Value"
+                        },
+                        "propConfig": {
+                          "props.text": {
+                            "binding": {
+                              "config": {
+                                "tagPath": "[default]Energy Meter/Energy/Export_kWh"
+                              },
+                              "transforms": [
+                                {
+                                  "format": "#,##0.##",
+                                  "formatType": "numeric",
+                                  "type": "format"
+                                }
+                              ],
+                              "type": "tag"
+                            }
+                          }
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#b91c1c",
+                            "fontSize": 28,
+                            "fontWeight": "bold"
+                          }
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "Unit"
+                        },
+                        "position": {
+                          "basis": "25px"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#991b1b",
+                            "fontSize": 12,
+                            "fontWeight": "500"
+                          },
+                          "text": "kWh"
+                        },
+                        "type": "ia.display.label"
+                      }
+                    ],
+                    "meta": {
+                      "name": "ExportEnergy"
+                    },
+                    "position": {
+                      "basis": "172px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "justify": "center",
+                      "style": {
+                        "background": "linear-gradient(to bottom right, #fee2e2, #fecaca)",
+                        "borderColor": "#fca5a5",
+                        "borderRadius": 16,
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "margin": 5,
+                        "padding": 20
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "Label"
+                        },
+                        "position": {
+                          "basis": "30px"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#1e40af",
+                            "fontSize": 13,
+                            "fontWeight": "600"
+                          },
+                          "text": "Total kVAh"
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "Value"
+                        },
+                        "propConfig": {
+                          "props.text": {
+                            "binding": {
+                              "config": {
+                                "tagPath": "[default]Energy Meter/Energy/Total_kVAh"
+                              },
+                              "transforms": [
+                                {
+                                  "format": "#,##0.##",
+                                  "formatType": "numeric",
+                                  "type": "format"
+                                }
+                              ],
+                              "type": "tag"
+                            }
+                          }
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#1e40af",
+                            "fontSize": 28,
+                            "fontWeight": "bold"
+                          }
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "Unit"
+                        },
+                        "position": {
+                          "basis": "25px"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#1e3a8a",
+                            "fontSize": 12,
+                            "fontWeight": "500"
+                          },
+                          "text": "kVAh"
+                        },
+                        "type": "ia.display.label"
+                      }
+                    ],
+                    "meta": {
+                      "name": "TotalKVAh"
+                    },
+                    "position": {
+                      "basis": "169px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "justify": "center",
+                      "style": {
+                        "background": "linear-gradient(to bottom right, #dbeafe, #bfdbfe)",
+                        "borderColor": "#93c5fd",
+                        "borderRadius": 16,
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "margin": 5,
+                        "padding": 20
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "Label"
+                        },
+                        "position": {
+                          "basis": "30px"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#b45309",
+                            "fontSize": 13,
+                            "fontWeight": "600"
+                          },
+                          "text": "Total kVArh"
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "Value"
+                        },
+                        "propConfig": {
+                          "props.text": {
+                            "binding": {
+                              "config": {
+                                "tagPath": "[default]Energy Meter/Energy/Total_kVArh"
+                              },
+                              "transforms": [
+                                {
+                                  "format": "#,##0.##",
+                                  "formatType": "numeric",
+                                  "type": "format"
+                                }
+                              ],
+                              "type": "tag"
+                            }
+                          }
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#b45309",
+                            "fontSize": 28,
+                            "fontWeight": "bold"
+                          }
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "Unit"
+                        },
+                        "position": {
+                          "basis": "25px"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#92400e",
+                            "fontSize": 12,
+                            "fontWeight": "500"
+                          },
+                          "text": "kVArh"
+                        },
+                        "type": "ia.display.label"
+                      }
+                    ],
+                    "meta": {
+                      "name": "TotalKVArh"
+                    },
+                    "position": {
+                      "basis": "167px"
+                    },
+                    "props": {
+                      "direction": "column",
+                      "justify": "center",
+                      "style": {
+                        "background": "linear-gradient(to bottom right, #fef3c7, #fde68a)",
+                        "borderColor": "#fcd34d",
+                        "borderRadius": 16,
+                        "borderStyle": "solid",
+                        "borderWidth": 2,
+                        "margin": 5,
+                        "padding": 20
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "Label"
+                        },
+                        "position": {
+                          "basis": "50px"
+                        },
+                        "props": {
+                          "text": "Energy Consumption"
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "PowerChart"
+                        },
+                        "position": {
+                          "basis": "306px"
+                        },
+                        "props": {
+                          "interaction": {
+                            "chartZoomLevel": 1,
+                            "rangeZoomLevel": 1
+                          }
+                        },
+                        "type": "ia.chart.powerchart"
+                      }
+                    ],
+                    "meta": {
+                      "name": "FlexContainer"
+                    },
+                    "position": {
+                      "basis": "700px"
+                    },
+                    "props": {
+                      "alignItems": "center",
+                      "direction": "column",
+                      "style": {
+                        "backgroundColor": "#FFFFFF2F",
+                        "borderBottomLeftRadius": 20,
+                        "borderBottomRightRadius": 20,
+                        "borderColor": "#D5D5D5",
+                        "borderStyle": "solid",
+                        "borderTopLeftRadius": 20,
+                        "borderTopRightRadius": 20,
+                        "borderWidth": 0.2
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  }
+                ],
+                "meta": {
+                  "name": "EnergyTotals"
+                },
+                "position": {
+                  "basis": "381px"
+                },
+                "props": {
+                  "style": {
+                    "margin": 10
+                  }
+                },
+                "type": "ia.container.flex"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "Icon"
+                        },
+                        "position": {
+                          "basis": "30px"
+                        },
+                        "props": {
+                          "color": "#4b5563",
+                          "path": "material/settings"
+                        },
+                        "type": "ia.display.icon"
+                      },
+                      {
+                        "meta": {
+                          "name": "Title"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#1f2937",
+                            "fontSize": 18,
+                            "fontWeight": "bold",
+                            "marginLeft": 10
+                          },
+                          "text": "Meter Configuration"
+                        },
+                        "type": "ia.display.label"
+                      }
+                    ],
+                    "meta": {
+                      "name": "ConfigHeader"
+                    },
+                    "position": {
+                      "basis": "40px"
+                    },
+                    "props": {
+                      "alignItems": "center"
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "position": {
+                              "basis": "25px"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#6b7280",
+                                "fontSize": 11,
+                                "fontWeight": "600"
+                              },
+                              "text": "CT RATIO"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "Value"
+                            },
+                            "propConfig": {
+                              "props.text": {
+                                "binding": {
+                                  "config": {
+                                    "expression": "toString({[default]Energy Meter/Configuration/CT_Primary}) + \"/\" + toString({[default]Energy Meter/Configuration/CT_Secondary})"
+                                  },
+                                  "type": "expr"
+                                }
+                              }
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 18,
+                                "fontWeight": "bold"
+                              }
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "CTRatio"
+                        },
+                        "position": {
+                          "basis": "225px"
+                        },
+                        "props": {
+                          "direction": "column",
+                          "style": {
+                            "backgroundColor": "#f9fafb",
+                            "borderRadius": 8,
+                            "margin": 5,
+                            "padding": 15
+                          }
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "position": {
+                              "basis": "25px"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#6b7280",
+                                "fontSize": 11,
+                                "fontWeight": "600"
+                              },
+                              "text": "PT RATIO"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "Value"
+                            },
+                            "propConfig": {
+                              "props.text": {
+                                "binding": {
+                                  "config": {
+                                    "expression": "toString({[default]Energy Meter/Configuration/PT_Primary}) + \"/\" + toString({[default]Energy Meter/Configuration/PT_Secondary})"
+                                  },
+                                  "type": "expr"
+                                }
+                              }
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 18,
+                                "fontWeight": "bold"
+                              }
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "PTRatio"
+                        },
+                        "position": {
+                          "basis": "208px"
+                        },
+                        "props": {
+                          "direction": "column",
+                          "style": {
+                            "backgroundColor": "#f9fafb",
+                            "borderRadius": 8,
+                            "margin": 5,
+                            "padding": 15
+                          }
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "position": {
+                              "basis": "25px"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#6b7280",
+                                "fontSize": 11,
+                                "fontWeight": "600"
+                              },
+                              "text": "COMMUNICATION"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "Value"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 18,
+                                "fontWeight": "bold"
+                              },
+                              "text": "Modbus RTU"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "Communication"
+                        },
+                        "position": {
+                          "basis": "219px"
+                        },
+                        "props": {
+                          "direction": "column",
+                          "style": {
+                            "backgroundColor": "#f9fafb",
+                            "borderRadius": 8,
+                            "margin": 5,
+                            "padding": 15
+                          }
+                        },
+                        "type": "ia.container.flex"
+                      },
+                      {
+                        "children": [
+                          {
+                            "meta": {
+                              "name": "Label"
+                            },
+                            "position": {
+                              "basis": "25px"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#6b7280",
+                                "fontSize": 11,
+                                "fontWeight": "600"
+                              },
+                              "text": "OPC SERVER"
+                            },
+                            "type": "ia.display.label"
+                          },
+                          {
+                            "meta": {
+                              "name": "Value"
+                            },
+                            "props": {
+                              "style": {
+                                "color": "#1f2937",
+                                "fontSize": 18,
+                                "fontWeight": "bold"
+                              },
+                              "text": "Ignition OPC UA"
+                            },
+                            "type": "ia.display.label"
+                          }
+                        ],
+                        "meta": {
+                          "name": "OPCServer"
+                        },
+                        "position": {
+                          "basis": "248px"
+                        },
+                        "props": {
+                          "direction": "column",
+                          "style": {
+                            "backgroundColor": "#f9fafb",
+                            "borderRadius": 8,
+                            "margin": 5,
+                            "padding": 15
+                          }
+                        },
+                        "type": "ia.container.flex"
+                      }
+                    ],
+                    "meta": {
+                      "name": "ConfigGrid"
+                    },
+                    "type": "ia.container.flex"
+                  }
+                ],
+                "meta": {
+                  "name": "ConfigSection"
+                },
+                "props": {
+                  "direction": "column",
+                  "style": {
+                    "backgroundColor": "#ffffff",
+                    "borderColor": "#e5e7eb",
+                    "borderRadius": 16,
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "margin": 10,
+                    "padding": 20
+                  }
+                },
+                "type": "ia.container.flex"
+              }
+            ],
+            "meta": {
+              "name": "MainContainer"
+            },
+            "position": {
+              "height": 1425,
+              "width": "100%"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "background": "linear-gradient(to bottom right, #f9fafb, #f3f4f6)",
+                "padding": 10
+              }
+            },
+            "type": "ia.container.flex"
+          }
+        ],
+        "meta": {
+          "name": "RootCoord"
+        },
+        "position": {
+          "height": 1400,
+          "width": "100%"
+        },
+        "type": "ia.container.coord"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "type": "ia.container.coord"
+  }
+}

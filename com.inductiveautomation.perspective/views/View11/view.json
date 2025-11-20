@@ -1,0 +1,276 @@
+{
+  "custom": {},
+  "params": {},
+  "props": {},
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "Label"
+                },
+                "props": {
+                  "style": {
+                    "color": "#1f2937",
+                    "fontSize": 16,
+                    "fontWeight": "bold"
+                  },
+                  "text": "Phase L1"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "meta": {
+                  "name": "StatusDot"
+                },
+                "position": {
+                  "basis": "15px"
+                },
+                "props": {
+                  "color": "#ef4444",
+                  "path": "material/fiber_manual_record"
+                },
+                "type": "ia.display.icon"
+              }
+            ],
+            "meta": {
+              "name": "PhaseHeader"
+            },
+            "position": {
+              "basis": "35px"
+            },
+            "props": {
+              "alignItems": "center",
+              "justify": "space-between",
+              "style": {
+                "overflow": "hidden"
+              }
+            },
+            "type": "ia.container.flex"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "meta": {
+                      "name": "Label"
+                    },
+                    "props": {
+                      "style": {
+                        "color": "#6b7280",
+                        "fontSize": 12
+                      },
+                      "text": "Voltage:"
+                    },
+                    "type": "ia.display.label"
+                  },
+                  {
+                    "meta": {
+                      "name": "Value"
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "config": {
+                            "expression": "toString({[default]Energy Meter/Voltage/Voltage_L1}, \"#,##0.00\") + \" V\""
+                          },
+                          "type": "expr"
+                        }
+                      }
+                    },
+                    "props": {
+                      "style": {
+                        "color": "#1f2937",
+                        "fontSize": 13,
+                        "fontWeight": "bold"
+                      }
+                    },
+                    "type": "ia.display.label"
+                  }
+                ],
+                "meta": {
+                  "name": "VoltageRow"
+                },
+                "position": {
+                  "basis": "49.8px"
+                },
+                "props": {
+                  "alignItems": "center",
+                  "justify": "space-between",
+                  "style": {
+                    "backgroundColor": "#ffffff",
+                    "borderRadius": 8,
+                    "margin": 3,
+                    "padding": 10
+                  }
+                },
+                "type": "ia.container.flex"
+              },
+              {
+                "children": [
+                  {
+                    "meta": {
+                      "name": "Label"
+                    },
+                    "props": {
+                      "style": {
+                        "color": "#6b7280",
+                        "fontSize": 12
+                      },
+                      "text": "Current:"
+                    },
+                    "type": "ia.display.label"
+                  },
+                  {
+                    "meta": {
+                      "name": "Value"
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "config": {
+                            "expression": "toString({[default]Energy Meter/Current/Current_L1}, \"#,##0.00\") + \" A\""
+                          },
+                          "type": "expr"
+                        }
+                      }
+                    },
+                    "props": {
+                      "style": {
+                        "color": "#1f2937",
+                        "fontSize": 13,
+                        "fontWeight": "bold"
+                      }
+                    },
+                    "type": "ia.display.label"
+                  }
+                ],
+                "meta": {
+                  "name": "CurrentRow"
+                },
+                "position": {
+                  "basis": "41px"
+                },
+                "props": {
+                  "alignItems": "center",
+                  "justify": "space-between",
+                  "style": {
+                    "backgroundColor": "#ffffff",
+                    "borderRadius": 8,
+                    "margin": 3,
+                    "padding": 10
+                  }
+                },
+                "type": "ia.container.flex"
+              },
+              {
+                "children": [
+                  {
+                    "meta": {
+                      "name": "Label"
+                    },
+                    "props": {
+                      "style": {
+                        "color": "#6b7280",
+                        "fontSize": 12
+                      },
+                      "text": "Power Factor:"
+                    },
+                    "type": "ia.display.label"
+                  },
+                  {
+                    "meta": {
+                      "name": "Value"
+                    },
+                    "propConfig": {
+                      "props.text": {
+                        "binding": {
+                          "config": {
+                            "expression": "toString({[default]Energy Meter/Power Factor/PF_L1}, \"0.000\")"
+                          },
+                          "type": "expr"
+                        }
+                      }
+                    },
+                    "props": {
+                      "style": {
+                        "color": "#1f2937",
+                        "fontSize": 13,
+                        "fontWeight": "bold"
+                      }
+                    },
+                    "type": "ia.display.label"
+                  }
+                ],
+                "meta": {
+                  "name": "PFRow"
+                },
+                "position": {
+                  "basis": "40px"
+                },
+                "props": {
+                  "alignItems": "center",
+                  "justify": "space-between",
+                  "style": {
+                    "backgroundColor": "#ffffff",
+                    "borderRadius": 8,
+                    "margin": 3,
+                    "padding": 10
+                  }
+                },
+                "type": "ia.container.flex"
+              }
+            ],
+            "meta": {
+              "name": "Metrics"
+            },
+            "position": {
+              "basis": "174px"
+            },
+            "props": {
+              "direction": "column",
+              "style": {
+                "overflow": "hidden"
+              }
+            },
+            "type": "ia.container.flex"
+          }
+        ],
+        "meta": {
+          "name": "PhaseL1"
+        },
+        "position": {
+          "height": 214,
+          "width": 333,
+          "x": 31,
+          "y": 16
+        },
+        "props": {
+          "direction": "column",
+          "style": {
+            "background": "linear-gradient(to bottom right, #ffffff, #f9fafb)",
+            "borderBottomLeftRadius": 90,
+            "borderBottomRightRadius": 40,
+            "borderColor": "#e5e7eb",
+            "borderRadius": 16,
+            "borderStyle": "solid",
+            "borderTopLeftRadius": 40,
+            "borderTopRightRadius": 90,
+            "borderWidth": 1,
+            "margin": 5,
+            "padding": 20
+          }
+        },
+        "type": "ia.container.flex"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "type": "ia.container.coord"
+  }
+}

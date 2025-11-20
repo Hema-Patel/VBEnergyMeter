@@ -1,0 +1,866 @@
+{
+  "custom": {},
+  "params": {},
+  "props": {
+    "defaultSize": {
+      "width": 1200
+    }
+  },
+  "root": {
+    "children": [
+      {
+        "children": [
+          {
+            "meta": {
+              "name": "title"
+            },
+            "props": {
+              "style": {
+                "color": "#2c3e50",
+                "fontSize": "28px",
+                "fontWeight": "bold"
+              },
+              "text": "Energy Meter Dashboard"
+            },
+            "type": "ia.display.label"
+          },
+          {
+            "meta": {
+              "name": "datetime"
+            },
+            "props": {
+              "style": {
+                "color": "#7f8c8d",
+                "fontSize": "14px"
+              },
+              "text": "Current Time: {view.now}"
+            },
+            "type": "ia.display.label"
+          }
+        ],
+        "meta": {
+          "name": "header"
+        },
+        "props": {
+          "align": "center",
+          "justify": "space-between",
+          "style": {
+            "backgroundColor": "#ffffff",
+            "borderRadius": "8px",
+            "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+            "marginBottom": "10px",
+            "padding": "20px"
+          }
+        },
+        "type": "ia.container.flex"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "powerIcon"
+                },
+                "props": {
+                  "path": "material/flash_on",
+                  "style": {
+                    "color": "#e74c3c",
+                    "fontSize": "40px",
+                    "marginBottom": "10px"
+                  }
+                },
+                "type": "ia.display.icon"
+              },
+              {
+                "meta": {
+                  "name": "powerTitle"
+                },
+                "props": {
+                  "style": {
+                    "color": "#7f8c8d",
+                    "fontSize": "14px",
+                    "marginBottom": "5px"
+                  },
+                  "text": "Current Power"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "meta": {
+                  "name": "powerValue"
+                },
+                "props": {
+                  "style": {
+                    "color": "#2c3e50",
+                    "fontSize": "24px",
+                    "fontWeight": "bold"
+                  },
+                  "text": "2,450 kW"
+                },
+                "type": "ia.display.label"
+              }
+            ],
+            "meta": {
+              "name": "currentPowerCard"
+            },
+            "props": {
+              "direction": "column",
+              "grow": 1,
+              "style": {
+                "backgroundColor": "#ffffff",
+                "borderRadius": "8px",
+                "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                "padding": "20px",
+                "textAlign": "center"
+              }
+            },
+            "type": "ia.container.flex"
+          },
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "consumptionIcon"
+                },
+                "props": {
+                  "path": "material/bar_chart",
+                  "style": {
+                    "color": "#3498db",
+                    "fontSize": "40px",
+                    "marginBottom": "10px"
+                  }
+                },
+                "type": "ia.display.icon"
+              },
+              {
+                "meta": {
+                  "name": "consumptionTitle"
+                },
+                "props": {
+                  "style": {
+                    "color": "#7f8c8d",
+                    "fontSize": "14px",
+                    "marginBottom": "5px"
+                  },
+                  "text": "Daily Consumption"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "meta": {
+                  "name": "consumptionValue"
+                },
+                "props": {
+                  "style": {
+                    "color": "#2c3e50",
+                    "fontSize": "24px",
+                    "fontWeight": "bold"
+                  },
+                  "text": "58.4 kWh"
+                },
+                "type": "ia.display.label"
+              }
+            ],
+            "meta": {
+              "name": "dailyConsumptionCard"
+            },
+            "props": {
+              "direction": "column",
+              "grow": 1,
+              "style": {
+                "backgroundColor": "#ffffff",
+                "borderRadius": "8px",
+                "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                "padding": "20px",
+                "textAlign": "center"
+              }
+            },
+            "type": "ia.container.flex"
+          },
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "costIcon"
+                },
+                "props": {
+                  "path": "material/attach_money",
+                  "style": {
+                    "color": "#27ae60",
+                    "fontSize": "40px",
+                    "marginBottom": "10px"
+                  }
+                },
+                "type": "ia.display.icon"
+              },
+              {
+                "meta": {
+                  "name": "costTitle"
+                },
+                "props": {
+                  "style": {
+                    "color": "#7f8c8d",
+                    "fontSize": "14px",
+                    "marginBottom": "5px"
+                  },
+                  "text": "Monthly Cost"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "meta": {
+                  "name": "costValue"
+                },
+                "props": {
+                  "style": {
+                    "color": "#2c3e50",
+                    "fontSize": "24px",
+                    "fontWeight": "bold"
+                  },
+                  "text": "$1,247.50"
+                },
+                "type": "ia.display.label"
+              }
+            ],
+            "meta": {
+              "name": "monthlyCostCard"
+            },
+            "props": {
+              "direction": "column",
+              "grow": 1,
+              "style": {
+                "backgroundColor": "#ffffff",
+                "borderRadius": "8px",
+                "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                "padding": "20px",
+                "textAlign": "center"
+              }
+            },
+            "type": "ia.container.flex"
+          },
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "efficiencyIcon"
+                },
+                "props": {
+                  "path": "material/eco",
+                  "style": {
+                    "color": "#f39c12",
+                    "fontSize": "40px",
+                    "marginBottom": "10px"
+                  }
+                },
+                "type": "ia.display.icon"
+              },
+              {
+                "meta": {
+                  "name": "efficiencyTitle"
+                },
+                "props": {
+                  "style": {
+                    "color": "#7f8c8d",
+                    "fontSize": "14px",
+                    "marginBottom": "5px"
+                  },
+                  "text": "Efficiency"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "meta": {
+                  "name": "efficiencyValue"
+                },
+                "props": {
+                  "style": {
+                    "color": "#2c3e50",
+                    "fontSize": "24px",
+                    "fontWeight": "bold"
+                  },
+                  "text": "94.2%"
+                },
+                "type": "ia.display.label"
+              }
+            ],
+            "meta": {
+              "name": "efficiencyCard"
+            },
+            "props": {
+              "direction": "column",
+              "grow": 1,
+              "style": {
+                "backgroundColor": "#ffffff",
+                "borderRadius": "8px",
+                "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                "padding": "20px",
+                "textAlign": "center"
+              }
+            },
+            "type": "ia.container.flex"
+          }
+        ],
+        "meta": {
+          "name": "metricsRow"
+        },
+        "props": {
+          "gap": "20px",
+          "style": {
+            "marginBottom": "20px"
+          }
+        },
+        "type": "ia.container.flex"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "chartTitle"
+                },
+                "props": {
+                  "style": {
+                    "color": "#2c3e50",
+                    "fontSize": "18px",
+                    "fontWeight": "bold",
+                    "marginBottom": "15px"
+                  },
+                  "text": "Power Consumption Trend (24h)"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "meta": {
+                  "name": "trendChart"
+                },
+                "props": {
+                  "plots": [
+                    {
+                      "axes": [],
+                      "color": "#3498db",
+                      "data": [
+                        {
+                          "x": 1700000000000,
+                          "y": 2100
+                        },
+                        {
+                          "x": 1700003600000,
+                          "y": 2250
+                        },
+                        {
+                          "x": 1700007200000,
+                          "y": 2400
+                        },
+                        {
+                          "x": 1700010800000,
+                          "y": 2350
+                        },
+                        {
+                          "x": 1700014400000,
+                          "y": 2500
+                        },
+                        {
+                          "x": 1700018000000,
+                          "y": 2450
+                        }
+                      ],
+                      "markers": [],
+                      "mode": "lines+markers",
+                      "name": "Power (kW)",
+                      "relativeWeight": 1,
+                      "trends": []
+                    }
+                  ],
+                  "style": {
+                    "height": "300px"
+                  },
+                  "xAxes": [
+                    {
+                      "id": "x1",
+                      "timeseries": true
+                    }
+                  ],
+                  "yAxes": [
+                    {
+                      "id": "y1",
+                      "title": "Power (kW)"
+                    }
+                  ]
+                },
+                "type": "ia.chart.timeseries"
+              }
+            ],
+            "meta": {
+              "name": "powerTrendChart"
+            },
+            "props": {
+              "direction": "column",
+              "grow": 2,
+              "style": {
+                "backgroundColor": "#ffffff",
+                "borderRadius": "8px",
+                "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                "padding": "20px"
+              }
+            },
+            "type": "ia.container.flex"
+          },
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "gaugeTitle"
+                },
+                "props": {
+                  "style": {
+                    "color": "#2c3e50",
+                    "fontSize": "18px",
+                    "fontWeight": "bold",
+                    "marginBottom": "15px",
+                    "textAlign": "center"
+                  },
+                  "text": "Current Load"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "meta": {
+                  "name": "powerGauge"
+                },
+                "props": {
+                  "max": 100,
+                  "min": 0,
+                  "needle": {
+                    "color": "#e74c3c"
+                  },
+                  "ranges": [
+                    {
+                      "color": "#27ae60",
+                      "max": 50,
+                      "min": 0
+                    },
+                    {
+                      "color": "#f39c12",
+                      "max": 80,
+                      "min": 50
+                    },
+                    {
+                      "color": "#e74c3c",
+                      "max": 100,
+                      "min": 80
+                    }
+                  ],
+                  "style": {
+                    "height": "250px"
+                  },
+                  "units": "%",
+                  "value": 75
+                },
+                "type": "ia.display.gauge"
+              }
+            ],
+            "meta": {
+              "name": "gaugeContainer"
+            },
+            "props": {
+              "direction": "column",
+              "grow": 1,
+              "style": {
+                "backgroundColor": "#ffffff",
+                "borderRadius": "8px",
+                "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                "padding": "20px"
+              }
+            },
+            "type": "ia.container.flex"
+          }
+        ],
+        "meta": {
+          "name": "chartsRow"
+        },
+        "props": {
+          "gap": "20px",
+          "style": {
+            "marginBottom": "20px"
+          }
+        },
+        "type": "ia.container.flex"
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "statusTitle"
+                },
+                "props": {
+                  "style": {
+                    "color": "#2c3e50",
+                    "fontSize": "18px",
+                    "fontWeight": "bold",
+                    "marginBottom": "15px"
+                  },
+                  "text": "System Status"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "meter1Label"
+                        },
+                        "props": {
+                          "style": {
+                            "fontSize": "14px"
+                          },
+                          "text": "Main Meter"
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "meter1Indicator"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#27ae60"
+                          },
+                          "value": true
+                        },
+                        "type": "ia.display.led"
+                      }
+                    ],
+                    "meta": {
+                      "name": "meter1Status"
+                    },
+                    "props": {
+                      "align": "center",
+                      "justify": "space-between"
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "meter2Label"
+                        },
+                        "props": {
+                          "style": {
+                            "fontSize": "14px"
+                          },
+                          "text": "Backup Meter"
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "meter2Indicator"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#27ae60"
+                          },
+                          "value": true
+                        },
+                        "type": "ia.display.led"
+                      }
+                    ],
+                    "meta": {
+                      "name": "meter2Status"
+                    },
+                    "props": {
+                      "align": "center",
+                      "justify": "space-between"
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "connectionLabel"
+                        },
+                        "props": {
+                          "style": {
+                            "fontSize": "14px"
+                          },
+                          "text": "Network Connection"
+                        },
+                        "type": "ia.display.label"
+                      },
+                      {
+                        "meta": {
+                          "name": "connectionIndicator"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#27ae60"
+                          },
+                          "value": true
+                        },
+                        "type": "ia.display.led"
+                      }
+                    ],
+                    "meta": {
+                      "name": "connectionStatus"
+                    },
+                    "props": {
+                      "align": "center",
+                      "justify": "space-between"
+                    },
+                    "type": "ia.container.flex"
+                  }
+                ],
+                "meta": {
+                  "name": "statusList"
+                },
+                "props": {
+                  "direction": "column",
+                  "gap": "10px"
+                },
+                "type": "ia.container.flex"
+              }
+            ],
+            "meta": {
+              "name": "systemStatusCard"
+            },
+            "props": {
+              "direction": "column",
+              "grow": 1,
+              "style": {
+                "backgroundColor": "#ffffff",
+                "borderRadius": "8px",
+                "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                "padding": "20px"
+              }
+            },
+            "type": "ia.container.flex"
+          },
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "alertsTitle"
+                },
+                "props": {
+                  "style": {
+                    "color": "#2c3e50",
+                    "fontSize": "18px",
+                    "fontWeight": "bold",
+                    "marginBottom": "15px"
+                  },
+                  "text": "Recent Alerts"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "meta": {
+                          "name": "alert1Icon"
+                        },
+                        "props": {
+                          "path": "material/warning",
+                          "style": {
+                            "color": "#f39c12",
+                            "fontSize": "16px"
+                          }
+                        },
+                        "type": "ia.display.icon"
+                      },
+                      {
+                        "meta": {
+                          "name": "alert1Text"
+                        },
+                        "props": {
+                          "style": {
+                            "color": "#856404",
+                            "fontSize": "12px"
+                          },
+                          "text": "High power consumption detected"
+                        },
+                        "type": "ia.display.label"
+                      }
+                    ],
+                    "meta": {
+                      "name": "alert1"
+                    },
+                    "props": {
+                      "align": "center",
+                      "gap": "10px",
+                      "style": {
+                        "backgroundColor": "#fff3cd",
+                        "borderRadius": "4px",
+                        "padding": "8px"
+                      }
+                    },
+                    "type": "ia.container.flex"
+                  },
+                  {
+                    "meta": {
+                      "name": "noMoreAlerts"
+                    },
+                    "props": {
+                      "style": {
+                        "color": "#7f8c8d",
+                        "fontSize": "12px",
+                        "fontStyle": "italic",
+                        "padding": "10px",
+                        "textAlign": "center"
+                      },
+                      "text": "No other active alerts"
+                    },
+                    "type": "ia.display.label"
+                  }
+                ],
+                "meta": {
+                  "name": "alertsList"
+                },
+                "props": {
+                  "direction": "column",
+                  "gap": "8px"
+                },
+                "type": "ia.container.flex"
+              }
+            ],
+            "meta": {
+              "name": "alertsCard"
+            },
+            "props": {
+              "direction": "column",
+              "grow": 1,
+              "style": {
+                "backgroundColor": "#ffffff",
+                "borderRadius": "8px",
+                "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                "padding": "20px"
+              }
+            },
+            "type": "ia.container.flex"
+          },
+          {
+            "children": [
+              {
+                "meta": {
+                  "name": "controlsTitle"
+                },
+                "props": {
+                  "style": {
+                    "color": "#2c3e50",
+                    "fontSize": "18px",
+                    "fontWeight": "bold",
+                    "marginBottom": "15px"
+                  },
+                  "text": "Quick Controls"
+                },
+                "type": "ia.display.label"
+              },
+              {
+                "children": [
+                  {
+                    "meta": {
+                      "name": "exportButton"
+                    },
+                    "props": {
+                      "style": {
+                        "backgroundColor": "#3498db",
+                        "border": "none",
+                        "borderRadius": "4px",
+                        "color": "white",
+                        "padding": "8px 16px"
+                      },
+                      "text": "Export Data"
+                    },
+                    "type": "ia.input.button"
+                  },
+                  {
+                    "meta": {
+                      "name": "resetButton"
+                    },
+                    "props": {
+                      "style": {
+                        "backgroundColor": "#e74c3c",
+                        "border": "none",
+                        "borderRadius": "4px",
+                        "color": "white",
+                        "padding": "8px 16px"
+                      },
+                      "text": "Reset Counters"
+                    },
+                    "type": "ia.input.button"
+                  },
+                  {
+                    "meta": {
+                      "name": "settingsButton"
+                    },
+                    "props": {
+                      "style": {
+                        "backgroundColor": "#95a5a6",
+                        "border": "none",
+                        "borderRadius": "4px",
+                        "color": "white",
+                        "padding": "8px 16px"
+                      },
+                      "text": "Settings"
+                    },
+                    "type": "ia.input.button"
+                  }
+                ],
+                "meta": {
+                  "name": "controlButtons"
+                },
+                "props": {
+                  "direction": "column",
+                  "gap": "10px"
+                },
+                "type": "ia.container.flex"
+              }
+            ],
+            "meta": {
+              "name": "controlsCard"
+            },
+            "props": {
+              "direction": "column",
+              "grow": 1,
+              "style": {
+                "backgroundColor": "#ffffff",
+                "borderRadius": "8px",
+                "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                "padding": "20px"
+              }
+            },
+            "type": "ia.container.flex"
+          }
+        ],
+        "meta": {
+          "name": "statusRow"
+        },
+        "props": {
+          "gap": "20px"
+        },
+        "type": "ia.container.flex"
+      }
+    ],
+    "meta": {
+      "name": "root"
+    },
+    "props": {
+      "direction": "column",
+      "gap": "20px",
+      "style": {
+        "backgroundColor": "#f5f5f5",
+        "padding": "20px"
+      }
+    },
+    "type": "ia.container.flex"
+  }
+}
